@@ -1,0 +1,98 @@
+/*prototype me we have some pre defined func like push,pop,cat,etc.*/
+/* 
+const student ={
+    calcMarks() {
+        console.log("student is fail"):
+    }
+};
+
+const simran ={
+marks:01,
+}; 
+
+simran.__proto__=student;
+
+
+
+because of this __proto__ , simran can access the data of student class and its obj
+
+*/
+
+/*it is very useful when we need to store data of many items in a single category 
+or we want to past a statement in many obj then we can declare a obj in starting 
+and then use it proto and double under score syntax keyword */
+
+
+/*if there is a func named x in an object and it uses proto to use iother func in it.
+if the name of those two function is same then priority will be given to obj ka khudka 
+wla function.*/
+
+
+
+
+
+
+
+
+
+/*CLASSES 
+when we want to make obj in bulk and tellinh ki is obj me ye ye save hoga is not efficient
+hence we use class
+
+eg:-
+class toyotaCar{
+start(){
+console.log("start");
+ }
+stop(){
+console.log("stop")
+}
+}
+
+let fortuner=new toyotaCar();
+let lexus= new toyotaCar();
+Syntax:-((let obj=new myclass();))
+
+
+*/
+
+/* CONSTRUCTOR- will come automatically even if undeclared.
+ class toyotaCar{
+ constructor(brand,milege){
+ console.log("creating new objects");
+ this.brand=brand;
+ this.milege=milege;
+ }
+start(){
+console.log("start");
+ }
+stop(){
+console.log("stop")
+}
+}
+
+let fortuner=new toyotaCar("fortuner,10");
+console.log(fortuner);
+
+ */
+
+
+
+
+
+/*INHERITANCE
+ class resume(){
+ age(){
+ console.log("20");
+ }
+ gender(){
+ console.log("female");
+ }
+}
+
+class simran extends resume{
+skills(){
+console.log("web developer");
+}
+}
+ */
